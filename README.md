@@ -1,52 +1,54 @@
-#  Evaluador de Expresiones con Pilas 
+# Stack-Based Expression Evaluator
 
-Aplicación de escritorio construida con Java que permite evaluar expresiones matemáticas utilizando un motor basado en **pilas**. Permite declarar variables, evaluar expresiones complejas, visualizar las pilas internas utilizadas en el proceso y mantener un historial de operaciones.
+*[Leer en español](README.es.md)*
+
+A desktop application built with Java that evaluates math expressions with an engine based on **stacks**. You can declare variables, evaluate complex expressions, see the internal stacks used along the way and keep a history of operations.
 
 ---
 
-## 🚀 Ejecución local
+## 🚀 Running it locally
 
 ```bash
-cd evaluador-expresiones-java
+git clone https://github.com/poncho-ajmv/EvaluadorExpresionesGUI.git
+cd EvaluadorExpresionesGUI
 chmod +x run.sh
 ./run.sh
 ```
 
 ---
 
-## 🧰 Tecnologías utilizadas
+## 🧰 Technologies
 
 - Java (JDK 11+)
 - Swing (GUI)
-- Estructuras de datos básicas
+- Basic data structures
 
 ---
 
-## ✨ Características principales
+## ✨ Main features
 
-- Evaluación de expresiones matemáticas con paréntesis y operadores (`+`, `-`, `*`, `/`)
-- Declaración y reasignación de variables por nombre
-- Visualización en vivo de las pilas de operandos y operadores
-- Interpretación del símbolo `@` como punto de inspección
-- Historial de expresiones evaluadas
-- Manejador de errores 
+- Evaluates math expressions with parentheses and operators (`+`, `-`, `*`, `/`)
+- Declares and reassigns variables by name
+- Live view of the operand and operator stacks
+- Reads the `@` symbol as an inspection point
+- History of evaluated expressions
+- Error handling
 
 ---
 
-## 📂 Estructura del proyecto
+## 📂 Project structure
 
 ```
-EvaluadorExpresionesPro/
+EvaluadorExpresionesGUI/
 
-├── Evaluador.java                
-├── run.sh                         
-└── README.md                      
+├── Evaluador.java
+├── run.sh
+├── README.md
+└── README.es.md
 ```
 
 ---
 
+## 🧾 License
 
-## 🧾 Licencia
-
-Este proyecto se distribuye bajo la licencia MIT.
-
+This project is distributed under the MIT license.
